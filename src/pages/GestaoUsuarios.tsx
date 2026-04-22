@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { usuariosMock } from '../data/mock';
-import { Search, Plus, Edit2, ShieldOff, ShieldCheck, Save, X } from 'lucide-react';
+import { Plus, Edit2, ShieldOff, ShieldCheck, Save, X } from 'lucide-react';
 
 const GestaoUsuarios = () => {
   const [usuarios, setUsuarios] = useState(usuariosMock);

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Save, CheckCircle2, Clock } from 'lucide-react';
 
 const ConfiguracoesWhatsapp = () => {

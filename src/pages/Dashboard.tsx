@@ -1,4 +1,4 @@
-import { Users, AlertTriangle, Syringe, FileCheck, RefreshCw, CheckCircle2, Activity } from 'lucide-react';
+import { RefreshCw, Activity } from 'lucide-react';
 import StatusBadge from '../components/StatusBadge';
 import { formulatiosMock } from '../data/mock';
 
@@ -79,9 +79,9 @@ const Dashboard = () => {
               {formulatiosMock.map((form) => (
                 <tr key={form.id} className="hover:bg-blue-50 transition-colors group">
                   <td className="px-5 py-3 font-mono text-xs font-medium text-slate-900">{form.id}</td>
-                  <td className="px-5 py-3 text-xs font-mono">{form.dataAtendimento}</td>
+                  <td className="px-5 py-3 text-xs font-mono">{form.dataNotificacao}</td>
                   <td className="px-5 py-3 text-xs">{form.tipoExposicao}</td>
-                  <td className="px-5 py-3 text-xs">{form.animal}</td>
+                  <td className="px-5 py-3 text-xs">{form.especieAnimal}</td>
                   <td className="px-5 py-3">
                     <StatusBadge status={form.status} />
                   </td>

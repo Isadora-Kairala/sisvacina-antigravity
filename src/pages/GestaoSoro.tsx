@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import { sorosMock } from '../data/mock';
-import { Syringe, AlertCircle, CheckCircle2, Clock, Edit2, PackageCheck, Send } from 'lucide-react';
+import { useState } from 'react';
+import { Syringe, AlertCircle, CheckCircle2, PackageCheck, Send } from 'lucide-react';
 
 const GestaoSoro = () => {
   const [soros, setSoros] = useState([

@@ -1,5 +1,5 @@
 import { NavLink, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, FileText, Syringe, Users, BarChart3, Bell, Settings, ClipboardList, Activity, LogOut, ShieldAlert, MessageSquare } from 'lucide-react';
+import { LayoutDashboard, FileText, Syringe, Users, BarChart3, Bell, ClipboardList, Activity, LogOut, ShieldAlert, MessageSquare } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 
 const Sidebar = () => {

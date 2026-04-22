@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { formulatiosMock } from '../data/mock';
-import { FileText, Copy, ArrowLeft, CheckCircle2, Search } from 'lucide-react';
+import { Copy, ArrowLeft, CheckCircle2, Search } from 'lucide-react';
 
 const Digitador = () => {
   const [view, setView] = useState('list'); // 'list' | 'view'

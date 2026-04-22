@@ -1,4 +1,5 @@
-import React, { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useState } from 'react';
+import type { ReactNode } from 'react';
 import { usuariosMock } from '../data/mock';
 
 export interface User {
@@ -6,6 +7,7 @@ export interface User {
   nome: string;
   perfil: 'Admin' | 'Enfermeiro' | 'Gestor' | 'Digitador';
   cpf: string;
+  unidade?: string;
 }
 
 interface AuthContextType {

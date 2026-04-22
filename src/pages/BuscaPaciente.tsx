@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Search, User, FileText, Syringe, AlertTriangle, CheckCircle2 } from 'lucide-react';
 
 const BuscaPaciente = () => {

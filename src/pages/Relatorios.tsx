@@ -1,11 +1,10 @@
-import React, { useState } from 'react';
-import { BarChart3, Download, CheckCircle2, Clock, AlertTriangle, Syringe, CalendarDays, UserX, AlertCircle, PackageX, PackageCheck } from 'lucide-react';
-import { useAuth } from '../contexts/AuthContext';
+import { useState } from 'react';
+import { BarChart3, Download, CheckCircle2, Clock, AlertTriangle, Syringe, CalendarDays, UserX, PackageX, PackageCheck } from 'lucide-react';
 
 const Relatorios = () => {
   const [gerado, setGerado] = useState(false);
   const [periodo, setPeriodo] = useState(new Date(Date.now() - 86400000).toISOString().split('T')[0]); // Padrão: dia anterior
-  const { user } = useAuth();
+  // const { user } = useAuth();
 
   const handleGerar = (e: React.FormEvent) => {
     e.preventDefault();

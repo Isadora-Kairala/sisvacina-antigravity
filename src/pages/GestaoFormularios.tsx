@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { formulatiosMock } from '../data/mock';
-import { FileText, CheckCircle2, Clock, AlertCircle, Edit2, XCircle, Search, Save } from 'lucide-react';
+import { CheckCircle2, Clock, AlertCircle, Save } from 'lucide-react';
 
 const GestaoFormularios = () => {
   const [formularios, setFormularios] = useState(formulatiosMock);

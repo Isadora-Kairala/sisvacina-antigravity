@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-import { Search, Syringe, Save, CheckCircle2, FilePlus, ArrowLeft } from 'lucide-react';
+import { Search, Syringe, CheckCircle2, FilePlus, ArrowLeft } from 'lucide-react';
 import { sorosMock } from '../data/mock';
 
 const SolicitacaoSoro = () => {

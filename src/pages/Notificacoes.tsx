@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { notificacoesWhatsappMock } from '../data/mock';
 import { MessageCircle, CheckCircle2, XCircle, Clock } from 'lucide-react';
 
